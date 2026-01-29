@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Eight Sparks App</title>
+
+  <!-- iOS -->
+  <meta name="apple-itunes-app" content="app-id=6743130738">
+
+  <script>
+    function redirect() {
+      var ua = navigator.userAgent || navigator.vendor || window.opera;
+
+      if (/android/i.test(ua)) {
+        window.location.href = "https://play.google.com/store/apps/details?id=com.eight.sparks";
+      } 
+      else if (/iPad|iPhone|iPod/.test(ua)) {
+        window.location.href = "https://apps.apple.com/sa/app/eight-sparks-customer/id6743130738";
+      } 
+      else {
+        window.location.href = "https://eight-sparks.com";
+      }
+    }
+
+    setTimeout(redirect, 500);
+  </script>
+</head>
+
+<body>
+  <p>Redirection vers l’application Eight Sparks…</p>
+</body>
+</html>
